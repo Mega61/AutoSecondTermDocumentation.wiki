@@ -1,1 +1,1 @@
-Welcome to the AutoSecondTermDocumentation wiki!
+[1. Introducción](https://github.com/Mega61/AutoSecondTermDocumentation/wiki/1.-Introducci%C3%B3n)
